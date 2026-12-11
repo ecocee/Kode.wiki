@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="kode-logo.jpg" alt="Kode" width="240" />
+<img src="banner.svg" alt="Kode" width="640" />
 
 **Kode** — a small, statically typed language that compiles to one native binary.
 
