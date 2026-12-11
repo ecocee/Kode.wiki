@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # JSON
 
 Kode parses and builds JSON through the `json` module and the `Json` type. There

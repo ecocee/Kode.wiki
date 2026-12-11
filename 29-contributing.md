@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Contributing
 
 Kode is developed in the open. Contributions are welcome.

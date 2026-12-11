@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # PostgreSQL
 
 Kode talks to PostgreSQL through the `pg` module. There is no ORM; queries use

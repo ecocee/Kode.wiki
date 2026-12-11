@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Memory model
 
 Kode uses reference counting. There is no garbage collector and no manual

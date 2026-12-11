@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # File system
 
 Kode reads and writes files and directories with built-in functions. There is no

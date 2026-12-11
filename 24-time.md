@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Time
 
 Time functions are available both as built-ins and through the `time` module.

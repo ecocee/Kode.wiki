@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Language tour
 
 A short walk through Kode. Each section links to a reference chapter.

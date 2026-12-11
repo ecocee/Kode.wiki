@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Strings and memory
 
 Strings are immutable and reference counted. There is no garbage collector

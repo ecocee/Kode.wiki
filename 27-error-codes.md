@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Error codes
 
 Kode uses stable diagnostic codes. Every error message starts with a code such as

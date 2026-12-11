@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Examples and cookbook
 
 Short recipes for common tasks. Each is a complete program you can save and run

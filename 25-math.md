@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Math
 
 The `math` module provides floating-point math functions and constants. It is

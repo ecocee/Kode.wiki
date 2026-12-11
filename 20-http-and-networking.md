@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # HTTP and networking
 
 Kode has an HTTP client, a multi-threaded HTTP/1.1 server, a router, and TLS

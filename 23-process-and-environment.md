@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Process and environment
 
 Kode can read arguments and environment, run other programs, sleep, and exit.

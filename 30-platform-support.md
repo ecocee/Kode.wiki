@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="480" />
+</p>
+
 # Platform support
 
 Kode compiles to a single native binary. There is no VM and no runtime to
