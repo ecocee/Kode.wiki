@@ -1,0 +1,34 @@
+# Process and environment
+
+Kode can read arguments and environment, run other programs, sleep, and exit.
+
+## Program arguments
+
+`args()` returns program arguments: `kode run app.kode -- a b` gives `["a", "b"]`.
+
+## Environment
+
+`env(name)` returns `string?` — the value of an environment variable, or `none`
+when it is not set.
+
+## Running programs
+
+`exec(program, args, cwd)` runs a program without a shell and returns
+`ProcessResult { code, stdout, stderr }`. An empty `cwd` inherits the current
+directory. A program that cannot start raises an error; a non-zero exit is a
+`code`, not an error.
+
+## Exit and timing
+
+- `exit(code)` — terminate the program with the given code.
+- `sleep(ms)` — pause for the given number of milliseconds.
+- `now_ms()` — current time in milliseconds.
+
+## Module form
+
+```
+now = time.now_ms()
+text = fs.read("notes.txt")
+```
+
+`time` module functions: `now_ms`, `sleep`. They map to `now_ms` and `sleep`.
