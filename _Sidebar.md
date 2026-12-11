@@ -41,8 +41,8 @@
 - [Interfaces](32-interfaces.md)
 
 **Other references**
-- [Spec chapters](../spec/)
-- [Cheat sheet](../cheatsheet.md)
-- [Error codes](../errors/index.md)
-- [Roadmap](../ROADMAP.md)
-- [ADR index](../adr/)
+- [Spec chapters](https://github.com/ecocee/Kode/tree/main/docs/spec/)
+- [Cheat sheet](https://github.com/ecocee/Kode/blob/main/docs/cheatsheet.md)
+- [Error codes](https://github.com/ecocee/Kode/blob/main/docs/errors/index.md)
+- [Roadmap](https://github.com/ecocee/Kode/blob/main/docs/ROADMAP.md)
+- [ADR index](https://github.com/ecocee/Kode/tree/main/docs/adr/)

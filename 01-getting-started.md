@@ -65,4 +65,4 @@ kode fmt hello.kode
 
 - Read the [language tour](02-language-tour.md).
 - Try the [tutorials](17-tutorials.md).
-- Look up shapes in the [cheat sheet](../cheatsheet.md).
+- Look up shapes in the [cheat sheet](https://github.com/ecocee/Kode/blob/main/docs/cheatsheet.md).

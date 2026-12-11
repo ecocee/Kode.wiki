@@ -38,4 +38,4 @@ v = might_fail() catch e { -1 }         # handle one expression
 
 - An uncaught error leaves the function and ends the program with a message.
 - Every diagnostic has a stable code; `kode explain E0220` shows it.
-- Error codes are listed in [docs/errors/index.md](../errors/index.md).
+- Error codes are listed in [docs/errors/index.md](https://github.com/ecocee/Kode/blob/main/docs/errors/index.md).

@@ -12,7 +12,7 @@ install beside it.
 
 ## Installing
 
-See [Getting started](01-getting-started.md) and [docs/install.md](../install.md)
+See [Getting started](01-getting-started.md) and [docs/install.md](https://github.com/ecocee/Kode/blob/main/docs/install.md)
 for per-platform instructions.
 
 ## Notes

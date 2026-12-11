@@ -46,8 +46,8 @@ There is no VM, no garbage collector, and no runtime to install beside it.
 
 ## Other references
 
-- [Spec chapters](../spec/) — formal language specification.
-- [Cheat sheet](../cheatsheet.md) — one page of shapes.
-- [Error codes](../errors/index.md) — stable diagnostic codes.
-- [Roadmap](../ROADMAP.md) — what is coming.
-- [ADR index](../adr/) — design decisions.
+- [Spec chapters](https://github.com/ecocee/Kode/tree/main/docs/spec/) — formal language specification.
+- [Cheat sheet](https://github.com/ecocee/Kode/blob/main/docs/cheatsheet.md) — one page of shapes.
+- [Error codes](https://github.com/ecocee/Kode/blob/main/docs/errors/index.md) — stable diagnostic codes.
+- [Roadmap](https://github.com/ecocee/Kode/blob/main/docs/ROADMAP.md) — what is coming.
+- [ADR index](https://github.com/ecocee/Kode/tree/main/docs/adr/) — design decisions.

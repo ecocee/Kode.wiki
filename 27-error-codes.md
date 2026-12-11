@@ -3,7 +3,7 @@
 Kode uses stable diagnostic codes. Every error message starts with a code such as
 `E0203`, and `kode explain E0203` prints the one-line explanation.
 
-The full list lives in [docs/errors/index.md](../errors/index.md). Common groups:
+The full list lives in [docs/errors/index.md](https://github.com/ecocee/Kode/blob/main/docs/errors/index.md). Common groups:
 
 - **E01xx** — syntax and parsing errors.
 - **E02xx** — type and semantic errors (unknown name, wrong type, missing
@@ -16,4 +16,4 @@ The full list lives in [docs/errors/index.md](../errors/index.md). Common groups
 The language server reports the same codes for the open buffer.
 
 For the formal list and the explanation text, see
-[docs/errors/index.md](../errors/index.md).
+[docs/errors/index.md](https://github.com/ecocee/Kode/blob/main/docs/errors/index.md).
