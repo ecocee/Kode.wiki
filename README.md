@@ -1,7 +1,22 @@
-# Kode Wiki
+<p align="center">
+  <img src="banner.svg" alt="Kode" width="640" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ecocee/Kode/blob/main/LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue.svg"></a>
+  <a href="https://github.com/ecocee/Kode/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ecocee/Kode?style=social"></a>
+  <a href="https://github.com/ecocee/Kode/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/ecocee/Kode"></a>
+  <a href="https://github.com/ecocee/Kode/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/ecocee/Kode"></a>
+</p>
+
+# Kode
 
 Kode is a small, statically typed language that compiles to one native binary.
 There is no VM, no garbage collector, and no runtime to install beside it.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/ecocee/Kode/main/setup.sh | sh
+```
 
 ## Start here
 
