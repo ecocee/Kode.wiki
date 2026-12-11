@@ -4,6 +4,12 @@
 
 # Platform support
 
+## In this article
+
+- [Supported](#supported)
+- [Installing](#installing)
+- [Notes](#notes)
+
 Kode compiles to a single native binary. There is no VM and no runtime to
 install beside it.
 

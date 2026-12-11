@@ -4,6 +4,14 @@
 
 # Collections
 
+## In this article
+
+- [Lists](#lists)
+- [Slices](#slices)
+- [Maps](#maps)
+- [Iteration](#iteration)
+- [Reference counting](#reference-counting)
+
 ## Lists
 
 ```kode

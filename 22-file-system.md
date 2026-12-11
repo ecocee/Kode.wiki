@@ -4,6 +4,12 @@
 
 # File system
 
+## In this article
+
+- [Files](#files)
+- [Directories](#directories)
+- [Module form](#module-form)
+
 Kode reads and writes files and directories with built-in functions. There is no
 external file library.
 

@@ -4,6 +4,20 @@
 
 # Standard library
 
+## In this article
+
+- [Console](#console)
+- [Text](#text)
+- [Bytes](#bytes)
+- [Strings](#strings)
+- [Lists and maps](#lists-and-maps)
+- [Files, program, time](#files-program-time)
+- [Modules](#modules)
+- [Web server](#web-server)
+- [PostgreSQL](#postgresql)
+- [JSON](#json)
+- [Math](#math)
+
 ## Console
 
 - `print(...)` — write values to stdout, separated by spaces, then a newline.

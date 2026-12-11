@@ -4,6 +4,19 @@
 
 # Syntax
 
+## In this article
+
+- [Lexical rules](#lexical-rules)
+- [Keywords](#keywords)
+- [Operators](#operators)
+- [Statements](#statements)
+- [Expressions](#expressions)
+- [Declarations](#declarations)
+- [Classes and enums](#classes-and-enums)
+- [Functions](#functions)
+- [Imports](#imports)
+- [Limits](#limits)
+
 ## Lexical rules
 
 - Source files end in `.kode` and are UTF-8. A leading UTF-8 BOM is skipped;

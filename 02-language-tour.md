@@ -4,6 +4,20 @@
 
 # Language tour
 
+## In this article
+
+- [Values and types](#values-and-types)
+- [Optionals](#optionals)
+- [Lists, maps and slices](#lists-maps-and-slices)
+- [Enums](#enums)
+- [Functions, classes and interfaces](#functions-classes-and-interfaces)
+- [Closures](#closures)
+- [Tasks and channels](#tasks-and-channels)
+- [Errors](#errors)
+- [Generics](#generics)
+- [Files and processes](#files-and-processes)
+- [PostgreSQL](#postgresql)
+
 A short walk through Kode. Each section links to a reference chapter.
 
 ## Values and types

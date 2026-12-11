@@ -4,6 +4,11 @@
 
 # Concurrency
 
+## In this article
+
+- [Tasks and channels](#tasks-and-channels)
+- [Channels](#channels)
+
 ## Tasks and channels
 
 ```kode

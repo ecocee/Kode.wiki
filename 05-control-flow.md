@@ -4,6 +4,15 @@
 
 # Control flow
 
+## In this article
+
+- [if / else](#if-else)
+- [while](#while)
+- [for](#for)
+- [match](#match)
+- [Ranges](#ranges)
+- [Logical operators](#logical-operators)
+
 ## if / else
 
 ```kode

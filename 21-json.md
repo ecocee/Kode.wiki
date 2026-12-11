@@ -4,6 +4,13 @@
 
 # JSON
 
+## In this article
+
+- [Parsing](#parsing)
+- [Building](#building)
+- [Modules](#modules)
+- [Notes](#notes)
+
 Kode parses and builds JSON through the `json` module and the `Json` type. There
 is no external JSON library to add.
 

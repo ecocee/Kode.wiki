@@ -4,6 +4,14 @@
 
 # Modules and imports
 
+## In this article
+
+- [Files](#files)
+- [Project layout](#project-layout)
+- [kode.toml](#kode-toml)
+- [Commands](#commands)
+- [Visibility](#visibility)
+
 ## Files
 
 ```kode

@@ -4,6 +4,14 @@
 
 # Memory model
 
+## In this article
+
+- [Ownership](#ownership)
+- [Strings and bytes](#strings-and-bytes)
+- [Cycles](#cycles)
+- [Optional scalars](#optional-scalars)
+- [Fixed-width integers](#fixed-width-integers)
+
 Kode uses reference counting. There is no garbage collector and no manual
 free. Values are freed when their reference count reaches zero.
 

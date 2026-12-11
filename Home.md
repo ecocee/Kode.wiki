@@ -11,6 +11,13 @@
 
 # Kode
 
+## In this article
+
+- [Start here](#start-here)
+- [Language reference](#language-reference)
+- [Standard library topics](#standard-library-topics)
+- [Other references](#other-references)
+
 Kode is a small, statically typed language that compiles to one native binary.
 There is no VM, no garbage collector, and no runtime to install beside it.
 

@@ -4,6 +4,14 @@
 
 # Classes, enums and interfaces
 
+## In this article
+
+- [Classes](#classes)
+- [Enums](#enums)
+- [Interfaces](#interfaces)
+- [Match](#match)
+- [Optional fields](#optional-fields)
+
 ## Classes
 
 ```kode

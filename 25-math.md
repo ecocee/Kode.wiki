@@ -4,6 +4,13 @@
 
 # Math
 
+## In this article
+
+- [Functions](#functions)
+- [Constants](#constants)
+- [Notes](#notes)
+- [Example](#example)
+
 The `math` module provides floating-point math functions and constants. It is
 also reachable as built-in functions through the module name.
 

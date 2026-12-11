@@ -4,6 +4,15 @@
 
 # Getting started
 
+## In this article
+
+- [Install](#install)
+- [First program](#first-program)
+- [Build a binary](#build-a-binary)
+- [Type check only](#type-check-only)
+- [Format](#format)
+- [Next steps](#next-steps)
+
 ## Install
 
 **macOS or Linux** — one line in a terminal:

@@ -4,6 +4,15 @@
 
 # Functions
 
+## In this article
+
+- [Declaration](#declaration)
+- [Default parameters](#default-parameters)
+- [Expression body](#expression-body)
+- [Function values and closures](#function-values-and-closures)
+- [Generics](#generics)
+- [Rules](#rules)
+
 ## Declaration
 
 ```kode

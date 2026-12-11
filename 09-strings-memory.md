@@ -4,6 +4,13 @@
 
 # Strings and memory
 
+## In this article
+
+- [Strings](#strings)
+- [Bytes](#bytes)
+- [StringBuilder](#stringbuilder)
+- [Memory model](#memory-model)
+
 Strings are immutable and reference counted. There is no garbage collector
 and no manual freeing.
 

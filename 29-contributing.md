@@ -4,6 +4,14 @@
 
 # Contributing
 
+## In this article
+
+- [Getting the source](#getting-the-source)
+- [Before you change code](#before-you-change-code)
+- [Style](#style)
+- [Tests](#tests)
+- [Pull requests](#pull-requests)
+
 Kode is developed in the open. Contributions are welcome.
 
 ## Getting the source

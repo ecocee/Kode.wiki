@@ -4,6 +4,13 @@
 
 # Testing
 
+## In this article
+
+- [Test blocks](#test-blocks)
+- [Assertions](#assertions)
+- [Conformance](#conformance)
+- [Leak checking](#leak-checking)
+
 ## Test blocks
 
 ```kode

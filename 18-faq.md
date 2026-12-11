@@ -4,6 +4,16 @@
 
 # FAQ
 
+## In this article
+
+- [Does Kode have a garbage collector?](#does-kode-have-a-garbage-collector)
+- [Is there inheritance?](#is-there-inheritance)
+- [Are strings mutable?](#are-strings-mutable)
+- [Can I use `&&` and `||`?](#can-i-use-and)
+- [Are there generics?](#are-there-generics)
+- [Is there a package manager?](#is-there-a-package-manager)
+- [What platforms are supported?](#what-platforms-are-supported)
+
 ## Does Kode have a garbage collector?
 
 No. Memory is reference counted. The compiler inserts retain/release.

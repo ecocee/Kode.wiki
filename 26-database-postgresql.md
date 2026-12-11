@@ -4,6 +4,15 @@
 
 # PostgreSQL
 
+## In this article
+
+- [Connecting](#connecting)
+- [Queries](#queries)
+- [Column types](#column-types)
+- [Connection pooling](#connection-pooling)
+- [TLS](#tls)
+- [Limitations](#limitations)
+
 Kode talks to PostgreSQL through the `pg` module. There is no ORM; queries use
 the extended protocol with parameters.
 

@@ -4,6 +4,12 @@
 
 # Time
 
+## In this article
+
+- [Built-ins](#built-ins)
+- [Module form](#module-form)
+- [Example](#example)
+
 Time functions are available both as built-ins and through the `time` module.
 
 ## Built-ins

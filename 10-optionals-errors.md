@@ -4,6 +4,11 @@
 
 # Optionals and errors
 
+## In this article
+
+- [Optionals](#optionals)
+- [Errors](#errors)
+
 ## Optionals
 
 ```kode

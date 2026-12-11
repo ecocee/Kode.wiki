@@ -4,6 +4,13 @@
 
 # Interfaces
 
+## In this article
+
+- [Declaring](#declaring)
+- [Implementing](#implementing)
+- [Using](#using)
+- [Notes](#notes)
+
 An interface declares a set of methods a class must implement. Dispatch is
 static where the concrete type is known.
 

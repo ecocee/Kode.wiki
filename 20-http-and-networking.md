@@ -4,6 +4,13 @@
 
 # HTTP and networking
 
+## In this article
+
+- [HTTP client](#http-client)
+- [Web server](#web-server)
+- [Router](#router)
+  - [TLS](#tls)
+
 Kode has an HTTP client, a multi-threaded HTTP/1.1 server, a router, and TLS
 support. There is no external web framework to install.
 

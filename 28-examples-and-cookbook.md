@@ -4,6 +4,18 @@
 
 # Examples and cookbook
 
+## In this article
+
+- [Read and print a file](#read-and-print-a-file)
+- [Count lines in a file](#count-lines-in-a-file)
+- [List a directory recursively](#list-a-directory-recursively)
+- [HTTP GET](#http-get)
+- [Serve a JSON endpoint](#serve-a-json-endpoint)
+- [Parse JSON and extract a field](#parse-json-and-extract-a-field)
+- [Run a program and capture output](#run-a-program-and-capture-output)
+- [Sleep and time](#sleep-and-time)
+- [Build a string efficiently](#build-a-string-efficiently)
+
 Short recipes for common tasks. Each is a complete program you can save and run
 with `kode run file.kode`.
 

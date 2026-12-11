@@ -4,6 +4,16 @@
 
 # Types
 
+## In this article
+
+- [Built-in types](#built-in-types)
+- [Declarations](#declarations)
+- [Optionals](#optionals)
+- [Numbers](#numbers)
+- [Base literals](#base-literals)
+- [Bytes](#bytes)
+- [StringBuilder](#stringbuilder)
+
 ## Built-in types
 
 | Type | Meaning |
