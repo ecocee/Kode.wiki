@@ -162,4 +162,4 @@ for row in rows["rows"].as_list() {
 pg.close(db)
 ```
 
-See the [reference chapters](README.md) for the full rules.
+See the [reference chapters](README) for the full rules.

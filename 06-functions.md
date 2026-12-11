@@ -40,7 +40,7 @@ print(apply(|x: int| x * x, 7))
 
 ## Generics
 
-See [Generics](11-generics.md).
+See [Generics](11-generics).
 
 ## Rules
 

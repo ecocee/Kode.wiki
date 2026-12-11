@@ -18,7 +18,7 @@ No. Use `and`, `or`, `not`.
 
 ## Are there generics?
 
-Yes. `fn name<T>(...)`. See [Generics](11-generics.md).
+Yes. `fn name<T>(...)`. See [Generics](11-generics).
 
 ## Is there a package manager?
 
