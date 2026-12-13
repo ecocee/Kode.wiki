@@ -17,6 +17,9 @@ Kode can read arguments and environment, run other programs, sleep, and exit.
 ## Program arguments
 
 `args()` returns program arguments: `kode run app.kode -- a b` gives `["a", "b"]`.
+If an argument is not valid UTF-8, each invalid byte sequence becomes U+FFFD in
+the returned string. The program does not abort. On the compiler's own command
+line, a non-UTF-8 path is refused with a usage error (exit 2), not a panic.
 
 ## Environment
 

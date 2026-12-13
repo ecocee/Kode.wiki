@@ -15,15 +15,21 @@ install beside it.
 
 ## Supported
 
-- **Linux** — x86_64 and aarch64. Released as a tarball and a `.deb`.
-- **macOS** — Apple Silicon and Intel. Released as a `.dmg`.
-- **Windows** — build path and CI job exist; a verified Windows release is
-  pending before a download is offered.
+- **Linux** — x86_64 is released as a tarball and a `.deb`. aarch64 builds
+  from source; no release asset is published.
+- **macOS** — Apple Silicon (arm64) is released as a `.tar.gz`, ad-hoc signed.
+  There is no `.dmg` and no Intel release asset; build Intel from source.
+- **Windows** — x86_64 is a **preview** target. A CI-built `.tar.gz` and
+  `Kode-Setup.exe` ship with each release. The published binary has not been run
+  by hand on a Windows machine, and it is unsigned, so SmartScreen may warn.
 
 ## Installing
 
-See [Getting started](01-getting-started) and [docs/install.md](https://github.com/ecocee/Kode/blob/main/docs/install.md)
-for per-platform instructions.
+See [Getting started](01-getting-started) and
+[docs/guides/install.md](https://github.com/ecocee/Kode/blob/main/docs/guides/install.md)
+for per-platform instructions. The precise matrix, with how each claim was
+checked, is in
+[docs/reference/platforms.md](https://github.com/ecocee/Kode/blob/main/docs/reference/platforms.md).
 
 ## Notes
 

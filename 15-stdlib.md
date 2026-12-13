@@ -33,7 +33,8 @@ Values that cannot be printed are E0203.
 
 ## Bytes
 
-- `bytes(n)` — buffer of `n` zero bytes (ADR 0043); not printable.
+- `bytes(n)` — buffer of `n` zero bytes (ADR 0043); not printable. A size that
+  overflows or cannot be allocated is a catchable runtime error, not an abort.
 - `b.size()`, `b.get(i)`, `b.set(i, v)`.
 
 ## Strings
@@ -42,7 +43,9 @@ Values that cannot be printed are E0203.
 `s.starts_with(t)`, `s.ends_with(t)`, `s.find(t)`, `s.upper()`, `s.lower()`,
 `s.trim()`, `s.replace(a, b)`, `s.repeat(n)`, `s.split(sep)`, `s.lines()`,
 `s.char_at(i)`, `s.is_empty()`, `s.count(sub)`, `s.to_int()`, `s.to_float()`,
-`chr(n)`.
+`chr(n)`. An `s.repeat(n)` result that is too large or cannot be allocated is a
+catchable runtime error: the program prints `kode: runtime error: ...` and exits
+1, instead of aborting.
 
 ## Lists and maps
 
