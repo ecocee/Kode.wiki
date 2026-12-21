@@ -49,7 +49,8 @@ catchable runtime error: the program prints `kode: runtime error: ...` and exits
 
 ## Lists and maps
 
-`xs.sort()`, `xs.pop()`, `xs.clear()`, `xs.reverse()`, `xs.contains(v)`,
+`xs.sort()` (also `[bool]`), `xs.pop()`, `xs.clear()`, `xs.reverse()`,
+`xs.contains(v)`,
 `xs.index_of(v)`, `xs.insert(i, v)`, `xs.remove_at(i)`, `xs.first()`,
 `xs.last()`, `words.join(sep)`, `m.remove(key)`, `m.values()`.
 

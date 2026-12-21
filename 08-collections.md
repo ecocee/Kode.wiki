@@ -17,7 +17,7 @@
 ```kode
 xs = [1, 2, 3]
 xs.add(10)                  # append
-xs.sort()                   # [int], [float], [string]
+xs.sort()                   # [int], [float], [string], [bool]
 print(xs[0], xs.len(), len(xs))
 print(xs.contains(2), xs.index_of(2))   # -1 when missing
 print(xs.first(), xs.last())
@@ -29,6 +29,9 @@ evens = xs.filter(|x: int| x % 2 == 0)
 ```
 
 An empty list needs a declared type: `xs: [int] = []`.
+
+List methods work on `[int]`, `[float]`, `[string]`, `[bool]` and on
+optional scalar lists such as `[int?]`, `[float?]` and `[bool?]`.
 
 ## Slices
 
